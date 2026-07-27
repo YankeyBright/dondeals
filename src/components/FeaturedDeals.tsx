@@ -1,7 +1,6 @@
 import { Link } from "react-router";
 import { ArrowRight } from "lucide-react";
 import { deals } from "@/data/deals";
-import { ProductSVGImage } from "./ProductSVGImage";
 import { Button } from "@/components/ui/button";
 
 export function FeaturedDeals() {
@@ -49,12 +48,7 @@ export function FeaturedDeals() {
                     className="w-full h-full object-contain p-4"
                   />
                 ) : (
-                  <ProductSVGImage
-                    productId={deal.id}
-                    productName={deal.name}
-                    category={deal.category}
-                    height={120}
-                  />
+                 "image not available"
                 )}
 
                 {/* Condition badge */}

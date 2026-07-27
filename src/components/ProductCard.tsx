@@ -2,7 +2,6 @@ import { useState } from "react";
 import { useNavigate } from "react-router";
 import { MapPin, Heart } from "lucide-react";
 import { type Deal } from "@/data/deals";
-import { ProductSVGImage } from "./ProductSVGImage";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
@@ -29,8 +28,7 @@ export function ProductCard({ deal }: ProductCardProps) {
             className="w-full h-full object-contain p-4"
           />
         ) : (
-          <ProductSVGImage productId={deal.id} productName={deal.name} category={deal.category} height={120} />
-        )}
+          "image not available")}
 
 
 
@@ -64,7 +62,7 @@ export function ProductCard({ deal }: ProductCardProps) {
         <h3 className="text-slate-100 font-bold text-sm tracking-tight mb-1 group-hover/item:text-blue-400 transition-colors line-clamp-1">
           {deal.name}
         </h3>
-        <p className="text-slate-400 text-xs leading-relaxed mb-4 line-clamp-2 min-h-[32px]">
+        <p className="text-slate-400 text-xs leading-relaxed mb-4 line-clamp-2 min-h-8">
           {deal.description}
         </p>
 
