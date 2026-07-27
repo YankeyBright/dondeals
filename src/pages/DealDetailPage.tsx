@@ -1,7 +1,6 @@
 import { useParams, Link } from "react-router";
 import { ArrowLeft, MapPin, Clock, MessageCircle, Share2 } from "lucide-react";
 import { deals } from "@/data/deals";
-import { ProductSVGImage } from "@/components/ProductSVGImage";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
@@ -51,12 +50,7 @@ export default function DealDetailPage() {
                 className="max-h-60 object-contain"
               />
             ) : (
-              <ProductSVGImage
-                productId={deal.id}
-                productName={deal.name}
-                category={deal.category}
-                height={240}
-              />
+              "image not available"
             )}
 
             {/* Condition badge */}
