@@ -1,7 +1,7 @@
 import { ArrowRight, PlusCircle, TrendingUp } from "lucide-react";
 import { Link } from "react-router";
 import { Button } from "@/components/ui/button";
-import heroBg from "@/assets/hero image.png";
+import heroBg from "/hero image.png";
 
 export function Hero() {
   return (
